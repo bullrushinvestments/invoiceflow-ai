@@ -1,0 +1,606 @@
+Now I have the full context of the InvoiceFlow AI branding and styles. Let me create a comprehensive FAQ page that matches the design.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - InvoiceFlow AI | Frequently Asked Questions</title>
+    <meta name="description" content="Find answers to common questions about InvoiceFlow AI - automated invoice collection, payment reminders, cash flow optimization, and more.">
+    <meta name="keywords" content="InvoiceFlow AI FAQ, invoice automation questions, payment collection help, accounts receivable FAQ, AR management support">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="FAQ - InvoiceFlow AI">
+    <meta property="og:description" content="Find answers to common questions about InvoiceFlow AI - automated invoice collection, payment reminders, and cash flow optimization.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bullrushinvestments.github.io/InvoiceFlow-AI/faq.html">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FAQ - InvoiceFlow AI">
+    <meta name="twitter:description" content="Find answers to common questions about InvoiceFlow AI - automated invoice collection, payment reminders, and cash flow optimization.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* FAQ Page Specific Styles */
+        .faq-content {
+            padding: 120px 0 60px;
+            min-height: calc(100vh - 200px);
+        }
+
+        .faq-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--dark);
+            text-align: center;
+        }
+
+        .faq-content .section-subtitle {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .faq-categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .faq-category-btn {
+            padding: 10px 20px;
+            background: var(--white);
+            border: 2px solid #e5e7eb;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--gray);
+            transition: all 0.3s;
+        }
+
+        .faq-category-btn:hover,
+        .faq-category-btn.active {
+            border-color: var(--primary);
+            color: var(--primary);
+            background: rgba(146, 64, 14, 0.05);
+        }
+
+        .faq-section {
+            margin-bottom: 50px;
+        }
+
+        .faq-section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--dark);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary);
+            display: inline-block;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            margin-bottom: 15px;
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--dark);
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: rgba(146, 64, 14, 0.02);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: 400;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-question::after {
+            content: '−';
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 25px 20px;
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        .faq-answer-content ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .faq-answer-content li {
+            margin-bottom: 8px;
+        }
+
+        .faq-contact {
+            background: var(--light);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .faq-contact h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .faq-contact p {
+            color: var(--gray);
+            margin-bottom: 25px;
+        }
+
+        .contact-options {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 25px;
+            background: var(--white);
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .contact-option:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-option .icon {
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .faq-content h1 {
+                font-size: 2rem;
+            }
+
+            .faq-question {
+                padding: 15px 20px;
+                font-size: 0.95rem;
+            }
+
+            .faq-answer-content {
+                padding: 0 20px 15px;
+            }
+
+            .faq-contact {
+                padding: 30px 20px;
+            }
+
+            .contact-options {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+                    <path d="M20 80 L50 20 L80 80 Z" fill="#92400e"/>
+                    <path d="M35 80 L50 45 L65 80 Z" fill="#f59e0b"/>
+                </svg>
+                <span class="logo-text">InvoiceFlow AI</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="pricing.html" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FAQ Content -->
+    <main class="faq-content">
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+            <p class="section-subtitle">Everything you need to know about InvoiceFlow AI</p>
+
+            <!-- Getting Started Section -->
+            <section class="faq-section" id="getting-started">
+                <h2>Getting Started</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">What is InvoiceFlow AI?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            InvoiceFlow AI is an intelligent invoice collection platform that helps businesses get paid faster. Using AI-powered payment prediction, automated follow-up sequences, and smart reminders, we turn your unpaid invoices into cash within 48 hours. Our platform automates the entire accounts receivable process so you can focus on growing your business.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How do I get started with InvoiceFlow AI?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Getting started is simple:
+                            <ul>
+                                <li>Sign up for a free trial - no credit card required</li>
+                                <li>Connect your existing invoicing system or upload invoices directly</li>
+                                <li>Configure your reminder preferences and payment terms</li>
+                                <li>Let our AI start optimizing your collections automatically</li>
+                            </ul>
+                            The entire setup takes less than 10 minutes, and our onboarding wizard guides you through each step.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Is there a free trial available?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! We offer a 14-day free trial on all plans with full access to features. No credit card is required to start. You can experience the complete power of InvoiceFlow AI before making any commitment.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What integrations do you support?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            InvoiceFlow AI integrates seamlessly with popular accounting and invoicing platforms including:
+                            <ul>
+                                <li>QuickBooks Online and Desktop</li>
+                                <li>Xero</li>
+                                <li>FreshBooks</li>
+                                <li>Stripe</li>
+                                <li>PayPal Business</li>
+                                <li>Wave Accounting</li>
+                                <li>Zoho Invoice</li>
+                            </ul>
+                            Our API also allows custom integrations with your existing systems.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features & Functionality Section -->
+            <section class="faq-section" id="features">
+                <h2>Features & Functionality</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">How does the AI payment prediction work?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our AI analyzes multiple factors to predict payment likelihood, including:
+                            <ul>
+                                <li>Customer payment history and patterns</li>
+                                <li>Invoice amount and due date timing</li>
+                                <li>Industry benchmarks and seasonal trends</li>
+                                <li>Communication engagement metrics</li>
+                            </ul>
+                            Each invoice receives a payment probability score and recommended actions to maximize collection chances. The AI also suggests optimal times to send invoices and reminders for the highest response rates.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What communication channels do you support?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            InvoiceFlow AI sends payment reminders through multiple channels:
+                            <ul>
+                                <li>Email with customizable templates</li>
+                                <li>SMS text messages</li>
+                                <li>WhatsApp Business messages</li>
+                            </ul>
+                            Our AI determines the best channel and timing for each customer based on their response history and preferences.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Can I customize the reminder messages?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Absolutely! You have full control over all reminder templates. You can customize the tone (friendly to firm), timing, frequency, and content of each message. We also provide A/B tested templates proven to increase collection rates. The Agency and Studio plans include branded templates with your logo and company styling.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What is the invoice factoring marketplace?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our one-click invoice factoring marketplace connects you with vetted financing partners who can provide immediate cash advances on your outstanding invoices. Instead of waiting 30, 60, or 90 days for payment, you can receive up to 90% of the invoice value within 24-48 hours. This feature is available on Studio plans and is completely optional.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How does the cash flow forecasting work?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our real-time dashboard analyzes your historical payment data, current outstanding invoices, and AI predictions to forecast your expected cash inflows. You can see projected payments by day, week, or month, helping you make better financial decisions and plan for expenses with confidence.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing & Billing Section -->
+            <section class="faq-section" id="pricing">
+                <h2>Pricing & Billing</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">What plans do you offer?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We offer three plans to fit different business needs:
+                            <ul>
+                                <li><strong>Solo ($29/month)</strong> - Perfect for freelancers and solopreneurs with up to 15 active clients</li>
+                                <li><strong>Agency ($79/month)</strong> - Ideal for growing businesses with up to 50 clients and advanced automation</li>
+                                <li><strong>Studio ($149/month)</strong> - Full-featured solution for established businesses with unlimited clients and API access</li>
+                            </ul>
+                            All plans include core automation features with increasing capabilities at each tier.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Can I change my plan later?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, you can upgrade or downgrade your plan at any time. When upgrading, you'll have immediate access to new features and will be charged a prorated amount. When downgrading, the change takes effect at your next billing cycle.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What payment methods do you accept?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We accept all major credit cards (Visa, Mastercard, American Express, Discover) and debit cards through our secure Stripe payment processing. For annual plans on Agency and Studio tiers, we also accept bank transfers and ACH payments.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Is there an annual discount?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! When you choose annual billing, you receive two months free - that's a 17% discount compared to monthly billing. Annual plans are available for all pricing tiers.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What is your refund policy?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We offer a 30-day money-back guarantee on all plans. If you're not completely satisfied with InvoiceFlow AI within the first 30 days, contact our support team for a full refund - no questions asked.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Security & Privacy Section -->
+            <section class="faq-section" id="security">
+                <h2>Security & Privacy</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">How do you protect my data?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Security is our top priority. We implement industry-leading security measures including:
+                            <ul>
+                                <li>256-bit SSL/TLS encryption for all data in transit</li>
+                                <li>AES-256 encryption for data at rest</li>
+                                <li>SOC 2 Type II compliance</li>
+                                <li>Regular third-party security audits</li>
+                                <li>Multi-factor authentication (MFA) support</li>
+                                <li>Role-based access controls</li>
+                            </ul>
+                            Your financial data is stored in secure, redundant data centers with 24/7 monitoring.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Do you share my customer data with third parties?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Never. Your customer data remains strictly confidential. We do not sell, rent, or share your business or customer information with third parties for marketing purposes. Data is only shared with service providers essential to delivering our service (like payment processors), and always under strict data protection agreements.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Are you GDPR compliant?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, InvoiceFlow AI is fully GDPR compliant. We provide tools for data portability, right to deletion requests, and consent management. Our EU customers' data can be stored in European data centers upon request.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Can I export my data?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, you can export all your data at any time in standard formats (CSV, JSON, PDF). This includes invoices, customer records, payment history, and analytics. Your data belongs to you, and we make it easy to access and transfer.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Support Section -->
+            <section class="faq-section" id="support">
+                <h2>Technical Support</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">What support options are available?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We offer multiple support channels:
+                            <ul>
+                                <li><strong>Solo Plan:</strong> Email support with 24-hour response time</li>
+                                <li><strong>Agency Plan:</strong> Priority email support with 4-hour response time</li>
+                                <li><strong>Studio Plan:</strong> Dedicated account manager, priority support, and phone support</li>
+                            </ul>
+                            All plans include access to our comprehensive knowledge base, video tutorials, and community forum.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer onboarding assistance?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! All new users receive access to our self-guided onboarding wizard and video tutorials. Agency and Studio plan customers also receive a personalized onboarding call with our success team to ensure you get the most out of InvoiceFlow AI from day one.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What is your uptime guarantee?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We maintain a 99.9% uptime SLA (Service Level Agreement). Our infrastructure is built on redundant cloud servers with automatic failover. You can check our real-time system status at any time on our status page.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Do you have an API for custom integrations?</div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, Studio plan subscribers have full API access to build custom integrations with their existing systems. Our RESTful API is well-documented with code examples in multiple programming languages. Webhooks are also available for real-time event notifications.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <div class="faq-contact">
+                <h3>Still Have Questions?</h3>
+                <p>Our team is here to help. Reach out and we'll get back to you as soon as possible.</p>
+                <div class="contact-options">
+                    <a href="mailto:support@invoiceflow-ai.com" class="contact-option">
+                        <span class="icon">📧</span>
+                        <span>Email Support</span>
+                    </a>
+                    <a href="contact.html" class="contact-option">
+                        <span class="icon">💬</span>
+                        <span>Contact Form</span>
+                    </a>
+                    <a href="index.html#demo" class="contact-option">
+                        <span class="icon">🎯</span>
+                        <span>Try Demo</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>InvoiceFlow AI</h3>
+                    <p>InvoiceFlow AI turns your unpaid invoices into cash within 48 hours. Automated follow-ups, smart reminders, guaranteed results.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="index.html#features">Features</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="index.html#demo">Try Demo</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 InvoiceFlow AI. All rights reserved. Powered by Genesis AI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion Functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                // Close all other items (optional - remove for multi-open)
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Toggle clicked item
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+```

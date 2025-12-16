@@ -1,0 +1,546 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - InvoiceFlow AI</title>
+    <meta name="description" content="Get in touch with InvoiceFlow AI. Our team is ready to help you streamline your invoice collection and get paid faster.">
+    <meta name="keywords" content="contact InvoiceFlow AI, invoice automation support, payment collection help, customer service">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact Us - InvoiceFlow AI">
+    <meta property="og:description" content="Get in touch with InvoiceFlow AI. Our team is ready to help you streamline your invoice collection.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bullrushinvestments.github.io/InvoiceFlow-AI/contact.html">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Us - InvoiceFlow AI">
+    <meta name="twitter:description" content="Get in touch with InvoiceFlow AI. Our team is ready to help you streamline your invoice collection.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+
+        .contact-hero h1 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 3rem;
+            color: #92400e;
+            margin-bottom: 1rem;
+        }
+
+        .contact-hero p {
+            font-family: 'Jost', sans-serif;
+            font-size: 1.25rem;
+            color: #78350f;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        .contact-form {
+            background: #fffbeb;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(146, 64, 14, 0.1);
+        }
+
+        .contact-form h2 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.75rem;
+            color: #92400e;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: 'Jost', sans-serif;
+            font-weight: 600;
+            color: #78350f;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #fcd34d;
+            border-radius: 8px;
+            font-family: 'Jost', sans-serif;
+            font-size: 1rem;
+            background: #fff;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #f59e0b;
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+        }
+
+        .contact-info {
+            padding: 20px 0;
+        }
+
+        .contact-info h2 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.75rem;
+            color: #92400e;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-card {
+            background: #fff;
+            border: 2px solid #fcd34d;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(146, 64, 14, 0.1);
+        }
+
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #fcd34d 0%, #f59e0b 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #92400e;
+        }
+
+        .info-content h3 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.1rem;
+            color: #92400e;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-content p {
+            font-family: 'Jost', sans-serif;
+            color: #78350f;
+            line-height: 1.6;
+        }
+
+        .info-content a {
+            color: #d97706;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .info-content a:hover {
+            text-decoration: underline;
+        }
+
+        .response-time {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            border: 2px solid #10b981;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .response-time svg {
+            width: 32px;
+            height: 32px;
+            fill: #059669;
+            flex-shrink: 0;
+        }
+
+        .response-time p {
+            font-family: 'Jost', sans-serif;
+            color: #065f46;
+            font-weight: 500;
+        }
+
+        .faq-section {
+            padding: 80px 0;
+            background: #fffbeb;
+        }
+
+        .faq-section h2 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 2.25rem;
+            color: #92400e;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .faq-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .faq-item {
+            background: #fff;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 10px rgba(146, 64, 14, 0.08);
+        }
+
+        .faq-item h3 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.1rem;
+            color: #92400e;
+            margin-bottom: 0.75rem;
+        }
+
+        .faq-item p {
+            font-family: 'Jost', sans-serif;
+            color: #78350f;
+            line-height: 1.7;
+        }
+
+        .footer {
+            background: #92400e;
+            color: #fef3c7;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+
+        .footer-brand .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand .logo-text {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.25rem;
+            color: #fcd34d;
+        }
+
+        .footer-brand p {
+            font-family: 'Jost', sans-serif;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        .footer-links h4 {
+            font-family: 'Fredoka', sans-serif;
+            color: #fcd34d;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links a {
+            font-family: 'Jost', sans-serif;
+            color: #fef3c7;
+            text-decoration: none;
+            opacity: 0.9;
+            transition: opacity 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 40px auto 0;
+            padding: 20px 20px 0;
+            border-top: 1px solid rgba(254, 243, 199, 0.2);
+            text-align: center;
+            font-family: 'Jost', sans-serif;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+                    <path d="M20 80 L50 20 L80 80 Z" fill="#92400e"/>
+                    <path d="M35 80 L50 45 L65 80 Z" fill="#f59e0b"/>
+                </svg>
+                <span class="logo-text">InvoiceFlow AI</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#features">Features</a>
+                <a href="index.html#pricing">Pricing</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Have questions about InvoiceFlow AI? Our team is here to help you streamline your invoice collection and boost your cash flow.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-grid">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="John Smith">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="john@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" placeholder="Your Company Inc.">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a topic...</option>
+                            <option value="demo">Request a Demo</option>
+                            <option value="pricing">Pricing Questions</option>
+                            <option value="support">Technical Support</option>
+                            <option value="partnership">Partnership Inquiry</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Tell us how we can help you..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h2>Other Ways to Reach Us</h2>
+                
+                <div class="info-card">
+                    <div class="info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </div>
+                    <div class="info-content">
+                        <h3>Email Us</h3>
+                        <p>For general inquiries:<br><a href="mailto:hello@invoiceflow.ai">hello@invoiceflow.ai</a></p>
+                        <p>For support:<br><a href="mailto:support@invoiceflow.ai">support@invoiceflow.ai</a></p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                        </svg>
+                    </div>
+                    <div class="info-content">
+                        <h3>Call Us</h3>
+                        <p>Sales: <a href="tel:+18005551234">1-800-555-1234</a></p>
+                        <p>Support: <a href="tel:+18005555678">1-800-555-5678</a></p>
+                        <p>Mon-Fri, 9AM-6PM EST</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <div class="info-content">
+                        <h3>Live Chat</h3>
+                        <p>Chat with our team in real-time through the chat widget on our website. Available during business hours.</p>
+                    </div>
+                </div>
+
+                <div class="response-time">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                    </svg>
+                    <p>Average response time: Under 2 hours during business hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>How quickly can I get started with InvoiceFlow AI?</h3>
+                <p>Most businesses are up and running within 24 hours. Our onboarding team will help you integrate your existing invoicing system and configure your automated collection workflows.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do you offer a free trial?</h3>
+                <p>Yes! We offer a 14-day free trial with full access to all features. No credit card required to start. You can process up to 50 invoices during your trial period.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What integrations do you support?</h3>
+                <p>InvoiceFlow AI integrates with QuickBooks, Xero, FreshBooks, Wave, Stripe, PayPal, and 50+ other accounting and payment platforms. Custom API integrations are also available.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Is my financial data secure?</h3>
+                <p>Absolutely. We use bank-level 256-bit encryption, are SOC 2 Type II certified, and never store sensitive payment information on our servers. Your data security is our top priority.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can I customize the follow-up messages?</h3>
+                <p>Yes! You can fully customize all email templates, SMS messages, and follow-up sequences. Our AI also learns your tone and adapts messages to match your brand voice.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32">
+                        <path d="M20 80 L50 20 L80 80 Z" fill="#fcd34d"/>
+                        <path d="M35 80 L50 45 L65 80 Z" fill="#f59e0b"/>
+                    </svg>
+                    <span class="logo-text">InvoiceFlow AI</span>
+                </a>
+                <p>AI-powered invoice collection that helps businesses get paid faster. Turn unpaid invoices into cash within 48 hours.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#pricing">Pricing</a></li>
+                    <li><a href="#">Integrations</a></li>
+                    <li><a href="#">API Docs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">GDPR</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 InvoiceFlow AI. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+```
